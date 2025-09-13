@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />    <meta property="og:description" content="Simple, elegant web development with HTML, CSS, and JavaScript" />
+    <meta
+      property="og:image"
+      content="https://mocha-cdn.com/og.png"
+      type="image/png"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:author" content="PureWeb" />
+    <meta property="og:site_name" content="PureWeb" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="PureWeb" />
+    <meta property="twitter:description" content="Simple, elegant web development with HTML, CSS, and JavaScript" />
+    <meta
+      property="twitter:image"
+      content="https://mocha-cdn.com/og.png"
+      type="image/png"
+    />
+    <link
+      rel="shortcut icon"
+      href="https://mocha-cdn.com/favicon.ico"
+      type="image/x-icon"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://mocha-cdn.com/apple-touch-icon.png"
+      type="image/png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Nobertweb</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">PureWeb</div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#services" class="nav-link">Services</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <div class="nav-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1 class="hero-title">Welcome to PureWeb</h1>
+            <p class="hero-subtitle">Crafting beautiful experiences with HTML, CSS, and JavaScript</p>
+            <button class="cta-button" id="ctaButton">Get Started</button>
+          </div>
+          <div class="hero-visual">
+            <div class="floating-elements">
+              <div class="element element-1"></div>
+              <div class="element element-2"></div>
+              <div class="element element-3"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="container">
+          <h2 class="section-title">About PureWeb</h2>
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="card-icon">🎨</div>
+              <h3>Beautiful Design</h3>
+              <p>Creating visually stunning interfaces that captivate and engage users.</p>
+            </div>
+            <div class="about-card">
+              <div class="card-icon">⚡</div>
+              <h3>Lightning Fast</h3>
+              <p>Optimized performance using pure web technologies without unnecessary bloat.</p>
+            </div>
+            <div class="about-card">
+              <div class="card-icon">📱</div>
+              <h3>Responsive</h3>
+              <p>Perfect adaptation to any screen size, from mobile to desktop.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="services">
+        <div class="container">
+          <h2 class="section-title">Our Services</h2>
+          <div class="services-grid">
+            <div class="service-item">
+              <h3>Web Development</h3>
+              <p>Custom websites built with clean, semantic HTML and modern CSS.</p>
+            </div>
+            <div class="service-item">
+              <h3>Interactive Features</h3>
+              <p>Dynamic functionality powered by vanilla JavaScript.</p>
+            </div>
+            <div class="service-item">
+              <h3>Performance Optimization</h3>
+              <p>Fast-loading sites optimized for speed and user experience.</p>
+            </div>
+            <div class="service-item">
+              <h3>Responsive Design</h3>
+              <p>Mobile-first approach ensuring perfect display on all devices.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Let's Create Something Amazing</h3>
+              <p>Ready to build your next project with pure web technologies?</p>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-icon">📧</span>
+                  <span>hello@pureweb.com</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon">📱</span>
+                  <span>+1 (555) 123-4567</span>
+                </div>
+              </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="submit-button">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>PureWeb</h3>
+            <p>Simple, elegant web development</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Technologies</h4>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 PureWeb. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
